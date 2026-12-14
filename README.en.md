@@ -1,10 +1,23 @@
-# KC Wallpaper Scaler 2.0.0
+<p align="center"><img src="assets/V2.png" width="96" alt="KC Wallpaper Scaler"></p>
 
-[Illustrated manual in Portuguese (PDF)](docs/KC-Wallpaper-Scaler-2.0-Manual.pdf)
+# KC Wallpaper Scaler 2.0.0
 
 [Português](README.md) · [Changes](CHANGELOG.md) · [Notices](THIRD_PARTY_NOTICES.md)
 
-Local Windows x64 release candidate by Urso & Rina, Kamuy Café. Publication is on hold. This source tree excludes the binary runtime, internal catalog, user files and AI payloads.
+Prepare wallpapers on Windows x64. Crop to exact dimensions, compare versions, add your watermark and export multiple images at once.
+
+**Source code and documentation.** The portable build is not yet publicly available. The AI workflows in the manual require separate components that are not included in this repository.
+
+![Queue and preview](docs/images/03-Interface.png)
+
+| Exact crop | Watermark preview |
+| --- | --- |
+| ![Exact crop](docs/images/06-Recorte-exato.png) | ![Watermark preview](docs/images/10-Carimbo.png) |
+
+<p align="center">
+  <a href="docs/KC-Wallpaper-Scaler-2.0-Manual.pdf"><img src="docs/images/manual.png" width="360" alt="Manual cover"></a><br>
+  <a href="docs/KC-Wallpaper-Scaler-2.0-Manual.pdf">Illustrated manual · PDF in Portuguese</a>
+</p>
 
 ## Portable use
 

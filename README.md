@@ -1,12 +1,23 @@
-# KC Wallpaper Scaler 2.0.0
+<p align="center"><img src="assets/V2.png" width="96" alt="KC Wallpaper Scaler"></p>
 
-[Manual ilustrado em PDF](docs/KC-Wallpaper-Scaler-2.0-Manual.pdf)
+# KC Wallpaper Scaler 2.0.0
 
 [English](README.en.md) · [Histórico](CHANGELOG.md) · [Créditos](docs/licencas.md) · [Fontes LGPL](docs/FONTES-LGPL.md)
 
-Candidato local para Windows x64. Sem autorização de publicação. A pasta deste repositório contém os fontes. As instruções de abertura abaixo se aplicam ao ZIP extraído.
+Prepare papéis de parede no Windows x64. Recorte em dimensões exatas, compare versões, aplique sua marca e exporte várias imagens de uma vez.
 
-Aplicativo desktop do Kamuy Café para ampliar, recortar, redimensionar, editar o fundo e carimbar imagens no Windows x64. O processamento é local, sem conta, telemetria ou conexão com serviços de imagem.
+**Código-fonte e documentação.** O pacote portátil ainda não está disponível ao público. Os exemplos de IA do manual exigem componentes separados que não acompanham este repositório.
+
+![Fila e prévia](docs/images/03-Interface.png)
+
+| Recorte exato | Prévia do carimbo |
+| --- | --- |
+| ![Recorte exato](docs/images/06-Recorte-exato.png) | ![Prévia do carimbo](docs/images/10-Carimbo.png) |
+
+<p align="center">
+  <a href="docs/KC-Wallpaper-Scaler-2.0-Manual.pdf"><img src="docs/images/manual.png" width="360" alt="Capa do manual"></a><br>
+  <a href="docs/KC-Wallpaper-Scaler-2.0-Manual.pdf">Manual de operação e bancada · PDF</a>
+</p>
 
 ## Abrir
 
