@@ -1,0 +1,10 @@
+data/
+.internal/
+runtime/
+dist/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+.env
+catalogo-interno.json
