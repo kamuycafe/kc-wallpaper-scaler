@@ -19,3 +19,5 @@ O programa ajusta a orientação pela informação EXIF. A exportação reencoda
 O gerenciador de componentes acessa GitHub, PyPI e NuGet somente para instalações solicitadas em homologação interna. Os componentes ficam em data/components. O processamento posterior é local.
 
 O motor externo escolhido pelo usuário opera com as permissões da conta local. A sessão também pode acessar caminhos de rede escolhidos pelo usuário e o seletor do Windows pode exibir locais de rede ou sincronizados. Essas operações pertencem ao motor escolhido, ao sistema ou ao serviço de armazenamento. Revise os arquivos de diagnóstico antes de compartilhá-los.
+
+Na primeira abertura, apenas após confirmação e sem a pasta wheels, preparar_qt.py obtém duas dependências de interface em files.pythonhosted.org. O servidor recebe os dados normais de conexão. O instalador não envia imagens. É possível usar wheels locais. A atualização de Visual C++ é feita separadamente pelo usuário junto à Microsoft.

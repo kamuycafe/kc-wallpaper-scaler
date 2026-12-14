@@ -1,6 +1,6 @@
 # Histórico de alterações
 
-## 2.0.0 — candidato aprovado em homologação local, 13/12/2026
+## 2.0.0 — 13/12/2026
 
 - KC Scale passou a se chamar KC Wallpaper Scaler. Novo ícone hexagonal V2 com contorno branco. O título permanece sem versão.
 - Gerenciador independente de ampliação e remoção de fundo, com progresso, cancelamento, verificação SHA-256, gerações e ativação transacional. Aviso inicial dispensável. Downloads sob restrição interna.
@@ -11,4 +11,8 @@
 
 - OS017 inclui o manual PDF aprovado por Rina e Urso e atualiza as somas de verificação.
 
-As versões 1.0 e montagens experimentais anteriores são referências internas preservadas. Este histórico não representa publicação de releases.
+As versões 1.0 e montagens experimentais anteriores são referências internas preservadas.
+
+### Instalação no Windows
+
+Execute Preparar.cmd antes de iniciar o aplicativo. Visual C++ x64 passa a ser pré-requisito do sistema. Qt e bindings são instalados separadamente por escolha explícita ou fornecidos localmente. Mantidos o editor, o manual e a instalação independente de IA.
