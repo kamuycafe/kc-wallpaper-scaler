@@ -1,5 +1,10 @@
 # Histórico de alterações
 
+## 2.0.1 — 14/12/2026
+
+- Preparação gráfica pelo EXE com confirmação e verificação de integridade. Preparar.cmd permanece para recuperação.
+- Instalações opcionais de IA disponíveis separadamente no gerenciador.
+
 ## 2.0.0 — 13/12/2026
 
 - KC Scale passou a se chamar KC Wallpaper Scaler. Novo ícone hexagonal V2 com contorno branco. O título permanece sem versão.

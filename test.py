@@ -55,7 +55,7 @@ with tempfile.TemporaryDirectory() as tmp:
     from PySide6.QtWidgets import QLabel
     from kc_scale import __version__
     from kc_scale.i18n import LANGUAGES,tr
-    assert __version__=='2.0'
+    assert __version__=='2.0.1'
     for lang in LANGUAGES:
         win.change_language(lang)
         assert win.windowTitle()==win.findChild(QLabel,'title').text()=='KC Wallpaper Scaler'
@@ -66,7 +66,7 @@ with tempfile.TemporaryDirectory() as tmp:
             dlg.reject()
         QTimer.singleShot(0,inspect)
         win.about()
-        assert tr("Versão 2.0") in seen and not any("1.0" in x for x in seen)
+        assert tr("Versão 2.0.1") in seen and not any("1.0" in x for x in seen)
     print('PASS About 9 languages and main title')
     win.close()
     print('PASS wheel, anchor, slider, limits, crop, compare, queue')

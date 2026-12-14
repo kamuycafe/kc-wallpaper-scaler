@@ -2,6 +2,7 @@
 from hashlib import sha256
 import json
 from pathlib import Path
+from uuid import uuid4
 import sys
 from tempfile import TemporaryDirectory
 from urllib.request import build_opener, HTTPRedirectHandler
@@ -27,13 +28,15 @@ def checked(path, digest):
     return data.decode('utf-8-sig')
 
 
-def install(folder=None):
-    if TARGET.exists():
+def install(folder=None, repair=False):
+    if TARGET.is_symlink() or TARGET.is_junction() or (TARGET.exists() and not repair):
         raise FileExistsError('kc-qt já existe. A instalação atual foi preservada.')
     manifest = checked(ROOT / 'qt.sha256', FILES)
     expected = {name: digest for digest, name in
                 (row.split('  ', 1) for row in manifest.splitlines())}
     sources = json.loads(checked(ROOT / 'docs/WHEELS-QT.json', INDEX))
+    transferred = 0
+    size = sum(spec["bytes"] for spec in sources)
     with TemporaryDirectory(dir=SITE, prefix='.preparar-') as tmp:
         work = Path(tmp)
         stage = work / 'qt'
@@ -52,8 +55,10 @@ def install(folder=None):
                         raise ValueError('Tamanho inválido')
                     h.update(chunk)
                     out.write(chunk)
+                    print("PROGRESS", (transferred + total)*95//size, flush=True)
             if total != spec['bytes'] or h.hexdigest() != spec['sha256_esperado']:
                 raise ValueError(name + ': SHA-256')
+            transferred += total
             with ZipFile(archive) as wheel:
                 for key in list(expected):
                     if key not in wheel.NameToInfo:
@@ -66,22 +71,34 @@ def install(folder=None):
                     dst.write_bytes(content)
         if expected:
             raise ValueError('Conjunto incompleto')
-        stage.rename(TARGET)
+        print("PROGRESS 98", flush=True)
+        previous = None
+        if repair and TARGET.is_dir():
+            previous = SITE / ("kc-qt-backup-" + uuid4().hex)
+            TARGET.rename(previous)
+        try:
+            stage.rename(TARGET)
+        except OSError:
+            if previous is not None:
+                previous.rename(TARGET)
+            raise
+        print("PROGRESS 100", flush=True)
 
 
 def main():
-    if TARGET.is_dir():
+    if "--gui" in sys.argv:
+        install(ROOT / "wheels" if "--local" in sys.argv else None, repair=True)
         return 0
     local = ROOT / 'wheels'
     if local.is_dir():
         print('Instalar Qt de wheels locais? / Install Qt from local wheels?')
     else:
-        print('KC Wallpaper Scaler 2.0 | Qt, PySide6 Essentials + Shiboken6 6.12.1')
+        print('KC Wallpaper Scaler 2.0.1 | Qt, PySide6 Essentials + Shiboken6 6.12.1')
         print('Baixar do PyPI? / Download from PyPI? 83.2 MB (files.pythonhosted.org)')
     print('LGPLv3 | docs/FONTES-LGPL.md | S/Y = Sim/Yes, Enter = Cancelar/Cancel')
     if input('> ').strip().lower() not in ('s', 'y', 'sim', 'yes'):
         return 1
-    install(local if local.is_dir() else None)
+    install(local if local.is_dir() else None, repair=True)
     return 0
 
 
@@ -90,6 +107,6 @@ if __name__ == '__main__':
         sys.exit(main())
     except (Exception, KeyboardInterrupt) as error:
         print('Falha / Setup failed:', error)
-        if sys.stdin.isatty():
+        if "--gui" not in sys.argv and sys.stdin.isatty():
             input('Enter')
         sys.exit(2)

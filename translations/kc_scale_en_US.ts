@@ -219,6 +219,10 @@
       <translation>Watermark</translation>
     </message>
     <message>
+      <source>Catálogo ausente ou inválido. Extraia novamente o ZIP oficial.</source>
+      <translation>Missing or invalid catalog. Extract the official ZIP again.</translation>
+    </message>
+    <message>
       <source>Centralizar recorte</source>
       <translation>Center crop</translation>
     </message>
@@ -249,6 +253,10 @@
     <message>
       <source>Componentes de IA não instalados</source>
       <translation>AI components not installed</translation>
+    </message>
+    <message>
+      <source>Componentes instalados: %1 de %2</source>
+      <translation>Installed components: %1 of %2</translation>
     </message>
     <message>
       <source>Concluído</source>
@@ -361,10 +369,6 @@
     <message>
       <source>Download aproximado de %1 MB do PyPI e GitHub para instalar ONNX Runtime DirectML/CPU e U²-NetP.</source>
       <translation>Downloads about %1 MB from PyPI and GitHub to install ONNX Runtime DirectML/CPU and U²-NetP.</translation>
-    </message>
-    <message>
-      <source>Downloads disponíveis somente na homologação interna.</source>
-      <translation>Downloads are available for internal testing only.</translation>
     </message>
     <message>
       <source>Duplicar</source>
@@ -611,6 +615,10 @@
     <message>
       <source>Instalado</source>
       <translation>Installed</translation>
+    </message>
+    <message>
+      <source>Instalando…</source>
+      <translation>Installing…</translation>
     </message>
     <message>
       <source>Instalação cancelada.</source>
@@ -1091,8 +1099,8 @@ Urso &amp; Rina</translation>
       <translation>Checking integrity…</translation>
     </message>
     <message>
-      <source>Versão 2.0</source>
-      <translation>Version 2.0</translation>
+      <source>Versão 2.0.1</source>
+      <translation>Version 2.0.1</translation>
     </message>
     <message>
       <source>Voltar</source>

@@ -218,6 +218,10 @@
       <translation>워터마크</translation>
     </message>
     <message>
+      <source>Catálogo ausente ou inválido. Extraia novamente o ZIP oficial.</source>
+      <translation>카탈로그가 없거나 잘못되었습니다. 공식 ZIP을 다시 압축 해제하세요.</translation>
+    </message>
+    <message>
       <source>Centralizar recorte</source>
       <translation>자르기 중앙에 배치</translation>
     </message>
@@ -248,6 +252,10 @@
     <message>
       <source>Componentes de IA não instalados</source>
       <translation>AI 구성 요소가 설치되지 않았습니다</translation>
+    </message>
+    <message>
+      <source>Componentes instalados: %1 de %2</source>
+      <translation>설치된 구성 요소: %1 / %2</translation>
     </message>
     <message>
       <source>Concluído</source>
@@ -360,10 +368,6 @@
     <message>
       <source>Download aproximado de %1 MB do PyPI e GitHub para instalar ONNX Runtime DirectML/CPU e U²-NetP.</source>
       <translation>PyPI와 GitHub에서 약 %1 MB를 다운로드하여 ONNX Runtime DirectML/CPU와 U²-NetP를 설치합니다.</translation>
-    </message>
-    <message>
-      <source>Downloads disponíveis somente na homologação interna.</source>
-      <translation>내부 테스트에서만 다운로드할 수 있습니다.</translation>
     </message>
     <message>
       <source>Duplicar</source>
@@ -610,6 +614,10 @@
     <message>
       <source>Instalado</source>
       <translation>설치됨</translation>
+    </message>
+    <message>
+      <source>Instalando…</source>
+      <translation>설치 중…</translation>
     </message>
     <message>
       <source>Instalação cancelada.</source>
@@ -1090,8 +1098,8 @@ Urso &amp; Rina</translation>
       <translation>무결성 확인 중…</translation>
     </message>
     <message>
-      <source>Versão 2.0</source>
-      <translation>버전 2.0</translation>
+      <source>Versão 2.0.1</source>
+      <translation>버전 2.0.1</translation>
     </message>
     <message>
       <source>Voltar</source>

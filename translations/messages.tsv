@@ -218,7 +218,7 @@ O recorte exato de %1 × %2 px não cabe na imagem de %3 × %4 px. Amplie a imag
 %1: recorte menor que %2 × %3 px.|%1: crop smaller than %2 × %3 px.|%1: recorte menor que %2 × %3 px.|%1：トリミング範囲が %2 × %3 px 未満です。|%1: область обрезки меньше %2 × %3 px.|%1: ritaglio inferiore a %2 × %3 px.|%1: 자르기 영역이 %2 × %3 px보다 작습니다.|%1：裁剪区域小于 %2 × %3 px。|%1: Zuschnitt kleiner als %2 × %3 px.
 Falha na inicialização.\n%1|Could not start KC Wallpaper Scaler.\n%1|No se pudo iniciar KC Wallpaper Scaler.\n%1|KC Wallpaper Scaler を起動できませんでした。\n%1|Не удалось запустить KC Wallpaper Scaler.\n%1|Impossibile avviare KC Wallpaper Scaler.\n%1|KC Wallpaper Scaler을 시작할 수 없습니다.\n%1|无法启动 KC Wallpaper Scaler。\n%1|KC Wallpaper Scaler konnte nicht gestartet werden.\n%1
 Documento indisponível.|Document unavailable.|Documento no disponible.|ドキュメントがありません。|Документ недоступен.|Documento non disponibile.|문서를 사용할 수 없습니다.|文档不可用。|Dokument nicht verfügbar.
-Versão 2.0|Version 2.0|Versión 2.0|バージョン 2.0|Версия 2.0|Versione 2.0|버전 2.0|版本 2.0|Version 2.0
+Versão 2.0.1|Version 2.0.1|Versión 2.0.1|バージョン 2.0.1|Версия 2.0.1|Versione 2.0.1|버전 2.0.1|版本 2.0.1|Version 2.0.1
 Upscale · Recorte · Identidade visual|Upscale · Crop · Branding|Ampliación · Recorte · Identidad visual|高解像度化 · トリミング · ブランド表示|Увеличение · Обрезка · Водяные знаки|Ingrandimento · Ritaglio · Identità visiva|확대 · 자르기 · 브랜드 표시|超分辨率 · 裁剪 · 品牌标识|Hochskalierung · Zuschnitt · Branding
 Desenvolvido por Urso & Rina|Developed by Urso & Rina|Desarrollado por Urso & Rina|開発：Urso & Rina|Разработчики: Urso & Rina|Sviluppato da Urso & Rina|개발: Urso & Rina|由 Urso & Rina 开发|Entwickelt von Urso & Rina
 Com assistência de implementação do Codex|Implementation assistance by Codex|Con asistencia de Codex en la implementación|実装協力：Codex|Помощь в реализации: Codex|Con il supporto di Codex per l'implementazione|구현 지원: Codex|Codex 协助实现|Unterstützung bei der Implementierung durch Codex
@@ -269,7 +269,7 @@ PyPI, GitHub e NuGet|PyPI, GitHub and NuGet|PyPI, GitHub y NuGet|PyPI、GitHub�
 Instalação concluída.|Installation complete.|Instalación completada.|インストールが完了しました。|Установка завершена.|Installazione completata.|설치가 완료되었습니다.|安装完成。|Installation abgeschlossen.
 Falha na instalação (%1).|Installation failed (%1).|Error de instalación (%1).|インストールに失敗しました（%1）。|Ошибка установки (%1).|Installazione non riuscita (%1).|설치 실패(%1).|安装失败（%1）。|Installation fehlgeschlagen (%1).
 Cancelar instalação|Cancel installation|Cancelar instalación|インストールをキャンセル|Отменить установку|Annulla installazione|설치 취소|取消安装|Installation abbrechen
-Downloads disponíveis somente na homologação interna.|Downloads are available for internal testing only.|Descargas disponibles solo para pruebas internas.|ダウンロードは内部テスト専用です。|Загрузка доступна только для внутреннего тестирования.|Download disponibili solo per test interni.|내부 테스트에서만 다운로드할 수 있습니다.|下载仅限内部测试。|Downloads sind nur für interne Tests verfügbar.
+Catálogo ausente ou inválido. Extraia novamente o ZIP oficial.|Missing or invalid catalog. Extract the official ZIP again.|Catálogo ausente o inválido. Vuelve a extraer el ZIP oficial.|カタログがないか無効です。公式ZIPを再展開してください。|Каталог отсутствует или повреждён. Распакуйте официальный ZIP заново.|Catalogo assente o non valido. Estrai di nuovo lo ZIP ufficiale.|카탈로그가 없거나 잘못되었습니다. 공식 ZIP을 다시 압축 해제하세요.|目录缺失或无效。请重新解压官方 ZIP。|Katalog fehlt oder ist ungültig. Offizielles ZIP erneut entpacken.
 Instalado|Installed|Instalado|インストール済み|Установлено|Installato|설치됨|已安装|Installiert
 Disponível|Available|Disponible|利用可能|Доступно|Disponibile|사용 가능|可用|Verfügbar
 Indisponível|Unavailable|No disponible|利用不可|Недоступно|Non disponibile|사용 불가|不可用|Nicht verfügbar
@@ -280,3 +280,6 @@ Instale os componentes para habilitar a ampliação por IA e a remoção de fund
 As demais ferramentas funcionam normalmente sem eles.|All other tools work normally without them.|Las demás herramientas funcionan normalmente sin ellos.|その他のツールはインストールしなくても通常どおり使えます。|Остальные инструменты работают и без них.|Gli altri strumenti funzionano normalmente anche senza questi componenti.|다른 도구는 해당 구성 요소 없이도 정상적으로 작동합니다.|其他工具无需这些组件即可正常使用。|Alle anderen Werkzeuge funktionieren auch ohne diese Komponenten wie gewohnt.
 Não mostrar este aviso novamente|Do not show this message again|No volver a mostrar este aviso|今後このメッセージを表示しない|Больше не показывать это сообщение|Non mostrare più questo avviso|이 알림을 다시 표시하지 않기|不再显示此提示|Diesen Hinweis nicht mehr anzeigen
 Agora não|Not now|Ahora no|今はしない|Не сейчас|Non ora|나중에|暂不|Jetzt nicht
+
+Componentes instalados: %1 de %2|Installed components: %1 of %2|Componentes instalados: %1 de %2|インストール済みのコンポーネント：%1 / %2|Установлено компонентов: %1 из %2|Componenti installati: %1 di %2|설치된 구성 요소: %1 / %2|已安装组件：%1 / %2|Installierte Komponenten: %1 von %2
+Instalando…|Installing…|Instalando…|インストール中…|Установка…|Installazione in corso…|설치 중…|正在安装…|Installation läuft…

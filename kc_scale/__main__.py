@@ -21,7 +21,7 @@ def main():
         QCoreApplication.setLibraryPaths([plugin_path])
     app = QApplication(sys.argv)
     app.setApplicationName("KC Wallpaper Scaler")
-    app.setApplicationVersion("2.0")
+    app.setApplicationVersion("2.0.1")
     app.setStyle("Fusion")
     app.setStyleSheet(STYLE)
     install_translations(app, root)

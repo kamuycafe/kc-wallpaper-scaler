@@ -13,7 +13,7 @@ from zipfile import ZipFile
 import instalar_fundo as installer
 from .engine import Cancelled
 
-CATALOG_DIGEST = "10078a4adf9017663a4151ac6327282ac0b7f1206eec26735b72dd66552cf049"
+CATALOG_DIGEST = "19678c740d52d0e7423c1fa11d73952237a15805260eee15be26f7a623141e68"
 VERSIONS = {"upscale": "20220424", "background": "u2netp-ort1.24.4-dml1.15.4"}
 SIZES = {"upscale": 45474481, "background": 252257187}
 ENGINE_NAME = "realesrgan-ncnn-vulkan.exe"
@@ -21,10 +21,7 @@ HASHES = Path(__file__).with_name("component_hashes.json")
 
 
 def catalog():
-    """An explicit internal launcher supplies a pinned catalog outside the package."""
-    location = os.environ.get("KC_INTERNAL_COMPONENT_CATALOG")
-    if not location:
-        return None
+    location = Path(__file__).resolve().parents[1] / "components.lock.json"
     try:
         with Path(location).open("rb") as stream:
             raw = stream.read(65537)
@@ -85,7 +82,7 @@ class ComponentStore:
     def install(self, kind, cancel, progress):
         spec = catalog()
         if spec is None:
-            raise PermissionError("Downloads disponíveis somente na homologação interna.")
+            raise PermissionError("Catálogo ausente ou inválido. Extraia novamente o ZIP oficial.")
         if kind not in VERSIONS:
             raise ValueError("Componente desconhecido.")
         if os.name != "nt" or os.environ.get("PROCESSOR_ARCHITECTURE", "").upper() != "AMD64":

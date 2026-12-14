@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/V2.png" width="96" alt="KC Wallpaper Scaler"></p>
 
-# KC Wallpaper Scaler 2.0.0
+# KC Wallpaper Scaler 2.0.1
 
-[Baixar para Windows x64](https://github.com/kamuycafe/kc-wallpaper-scaler/releases/download/v2.0.0/KC-Wallpaper-Scaler-2.0-win-x64.zip) · [SHA-256](https://github.com/kamuycafe/kc-wallpaper-scaler/releases/download/v2.0.0/SHA256SUMS.txt)
+[Baixar para Windows x64](https://github.com/kamuycafe/kc-wallpaper-scaler/releases/download/v2.0.1/KC-Wallpaper-Scaler-2.0.1-win-x64.zip) · [SHA-256](https://github.com/kamuycafe/kc-wallpaper-scaler/releases/download/v2.0.1/SHA256SUMS.txt)
 
 [English](README.en.md) · [Histórico](CHANGELOG.md) · [Créditos](docs/licencas.md) · [Fontes LGPL](docs/FONTES-LGPL.md)
 
@@ -23,13 +23,11 @@ Os exemplos de IA do manual exigem componentes separados que não acompanham est
 
 ## Preparação inicial no Windows x64
 
-1. Instale ou atualize o [Microsoft Visual C++ Redistributable v14 x64](https://aka.ms/vc14/vc_redist.x64.exe) diretamente da Microsoft. Mantenha uma versão compatível ou mais recente já instalada. Use Windows 10/11 x64 com .NET Framework 4.x. O aplicativo não instala o pacote Microsoft.
-2. Extraia o ZIP em uma pasta nova e gravável. Guarde um backup de data. Não misture arquivos com versões antigas.
-3. Execute **Preparar.cmd** uma vez antes de abrir **KC Wallpaper Scaler.exe** ou **Iniciar.cmd**. Confirme com S e Enter para obter PySide6 Essentials e Shiboken6 6.12.1 do PyPI (83,2 MB). Enter sem resposta cancela. Os arquivos de interface ficam em runtime/Lib/site-packages/kc-qt. A abertura seguinte dispensa essa etapa e funciona offline.
-4. Para preparar sem internet, obtenha antes os dois wheels indicados em [WHEELS-QT.json](docs/WHEELS-QT.json), sem renomear. Coloque-os em uma pasta chamada wheels ao lado do EXE. Se essa pasta existir, o instalador usará apenas os arquivos locais. Após instalar, guarde os wheels à parte. Em caso de erro, confira os hashes e execute runtime\python.exe -IB preparar_qt.py no terminal da pasta.
-5. Não redistribua uma pasta já preparada. A instalação de Qt é independente da IA. Os motores, modelos e catálogo de homologação não acompanham o pacote. O manual aprovado também ilustra a bancada interna. Para a instalação desta edição, siga os passos acima.
-
-**Validação da instalação.** Testamos o Preparar.cmd com os dois wheels oficiais locais e o Visual C++ atualizado já instalado. O download pela rede foi simulado. Ainda faltam testes em Windows limpo, com download real e com a preparação automática ao abrir o EXE diretamente. Use Preparar.cmd antes do primeiro uso.
+1. Confira o SHA-256 do ZIP. Faça backup de data e extraia tudo em uma pasta nova e gravável. Não misture versões.
+2. Abra **KC Wallpaper Scaler.exe**. Se faltarem dependências, escolha **Instalar e abrir** ou **Agora não**. A preparação gráfica usa .NET Framework 4.x. O instalador oficial do Visual C++ x64 pode pedir elevação ou reinicialização. Confira o fornecedor Microsoft e respeite os avisos do Windows.
+3. Aguarde a instalação do Qt para Python 6.12.1 (83,2 MB). Sem internet, com Visual C++ compatível já instalado, coloque os dois arquivos originais de [WHEELS-QT.json](docs/WHEELS-QT.json) na pasta wheels junto ao EXE. Se essa pasta existir, somente ela será usada.
+4. Em caso de falha, verifique a conexão, as permissões e o [Visual C++ x64](https://aka.ms/vc14/vc_redist.x64.exe). Use **Preparar.cmd** somente para recuperar o Qt. Se o hash divergir, descarte o arquivo e confira a versão oficial.
+5. Estas instruções atualizam o primeiro uso do manual 2.0. Não redistribua a pasta preparada. Para desinstalar, salve seus dados e remova a pasta portátil. Preserve o runtime compartilhado do Windows.
 
 ## Usar
 
@@ -56,11 +54,11 @@ O KC Wallpaper Scaler detecta um idioma compatível na interface do Windows e us
 
 ## Componentes opcionais
 
-A edição básica funciona sem IA. Em homologação interna, use **Baixar componentes** para instalar Ampliação por IA (45,5 MB) e Remoção de fundo (252,3 MB). Após instalar, a inferência é local. A ampliação usa Vulkan e o fundo usa DirectML ou CPU. Os downloads ficam bloqueados sem o catálogo interno. 
+A edição básica funciona sem IA. Use **Baixar componentes** para instalar Ampliação por IA (45,5 MB) e Remoção de fundo (252,3 MB). Após instalar, a inferência é local. A ampliação usa Vulkan e o fundo usa DirectML ou CPU. Os downloads são verificados por SHA-256. Consulte os termos de cada fornecedor em docs/licencas.md. Depois da instalação, o editor e os componentes instalados funcionam offline. 
 
 ## Reconstrução no Windows
 
-Use o PowerShell na raiz dos fontes. Execute ./montar.ps1 -Runtime "C:\referencia\runtime" -Destino "C:\saida\KC-Wallpaper-Scaler-2.0-win-x64" indicando o runtime original da montagem homologada e uma pasta nova. O script compara runtime.sha256 e usa o compilador do .NET Framework 4.x. Este caminho recompõe a versão de referência. Para usar bibliotecas modificadas, substitua-as após montar conforme docs/FONTES-LGPL.md. Os hashes da receita não são impostos na inicialização. A montagem não baixa arquivos nem inclui o catálogo interno.
+Use o PowerShell na raiz dos fontes. Execute ./montar.ps1 -Runtime "C:\referencia\runtime" -Destino "C:\saida\KC-Wallpaper-Scaler-2.0.1-win-x64" indicando o runtime original da montagem homologada e uma pasta nova. O script compara runtime.sha256 e usa o compilador do .NET Framework 4.x. Este caminho recompõe a versão de referência. Para usar bibliotecas modificadas, substitua-as após montar conforme docs/FONTES-LGPL.md. Os hashes da receita não são impostos na inicialização. A montagem não baixa arquivos nem inclui o catálogo interno.
 
 Para regenerar os catálogos após editar translations/messages.tsv, execute runtime\python.exe -IB translations\build_catalogs.py CAMINHO_DO_LRELEASE em uma cópia de trabalho, com lrelease compatível. Teste o zoom e Sobre com o Python portátil e test.py. Os testes usam preferências temporárias. Não commite data, componentes instalados, builds ou logs.
 

@@ -218,6 +218,10 @@
       <translation>水印</translation>
     </message>
     <message>
+      <source>Catálogo ausente ou inválido. Extraia novamente o ZIP oficial.</source>
+      <translation>目录缺失或无效。请重新解压官方 ZIP。</translation>
+    </message>
+    <message>
       <source>Centralizar recorte</source>
       <translation>居中裁剪框</translation>
     </message>
@@ -248,6 +252,10 @@
     <message>
       <source>Componentes de IA não instalados</source>
       <translation>尚未安装 AI 组件</translation>
+    </message>
+    <message>
+      <source>Componentes instalados: %1 de %2</source>
+      <translation>已安装组件：%1 / %2</translation>
     </message>
     <message>
       <source>Concluído</source>
@@ -360,10 +368,6 @@
     <message>
       <source>Download aproximado de %1 MB do PyPI e GitHub para instalar ONNX Runtime DirectML/CPU e U²-NetP.</source>
       <translation>将从 PyPI 和 GitHub 下载约 %1 MB，以安装 ONNX Runtime DirectML/CPU 和 U²-NetP。</translation>
-    </message>
-    <message>
-      <source>Downloads disponíveis somente na homologação interna.</source>
-      <translation>下载仅限内部测试。</translation>
     </message>
     <message>
       <source>Duplicar</source>
@@ -610,6 +614,10 @@
     <message>
       <source>Instalado</source>
       <translation>已安装</translation>
+    </message>
+    <message>
+      <source>Instalando…</source>
+      <translation>正在安装…</translation>
     </message>
     <message>
       <source>Instalação cancelada.</source>
@@ -1090,8 +1098,8 @@ Urso &amp; Rina</translation>
       <translation>正在验证完整性…</translation>
     </message>
     <message>
-      <source>Versão 2.0</source>
-      <translation>版本 2.0</translation>
+      <source>Versão 2.0.1</source>
+      <translation>版本 2.0.1</translation>
     </message>
     <message>
       <source>Voltar</source>

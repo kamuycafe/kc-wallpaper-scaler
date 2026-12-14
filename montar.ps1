@@ -5,7 +5,7 @@ if(Test-Path -LiteralPath $Destino){throw 'Destino existente'}
 $dest=$ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Destino)
 if($dest.StartsWith($Runtime+'\',[StringComparison]::OrdinalIgnoreCase)){throw 'Escolha outro destino'}
 New-Item -ItemType Directory -Path $dest | Out-Null
-foreach($item in 'Preparar.cmd','preparar_qt.py','qt.sha256','assets','docs','kc_scale','translations','LICENSE','PRIVACY.md','SECURITY.md','THIRD_PARTY_NOTICES.md','requirements.txt','Iniciar.cmd','Instalar-Fundo.cmd','instalar_fundo.py'){
+foreach($item in 'Preparar.cmd','preparar_qt.py','qt.sha256','components.lock.json','assets','docs','kc_scale','translations','LICENSE','PRIVACY.md','SECURITY.md','THIRD_PARTY_NOTICES.md','requirements.txt','Iniciar.cmd','Instalar-Fundo.cmd','instalar_fundo.py'){
     Copy-Item -LiteralPath (Join-Path $PSScriptRoot $item) -Destination $dest -Recurse -Exclude '*.pyc','__pycache__'
 }
 Copy-Item -LiteralPath "$PSScriptRoot/manual-portatil.md" -Destination "$dest/README.md"
@@ -19,7 +19,7 @@ foreach($line in Get-Content "$PSScriptRoot/runtime.sha256" -Encoding utf8){
     if((Get-FileHash -LiteralPath $target).Hash -ne $sum){throw "SHA-256 $file"}
 }
 Set-Content -LiteralPath "$dest/runtime/Lib/site-packages/kc-qt.pth" -Encoding ascii -Value 'kc-qt'
-& "$env:WINDIR/Microsoft.NET/Framework64/v4.0.30319/csc.exe" /nologo /target:winexe /platform:x64 /codepage:65001 "/win32manifest:$PSScriptRoot\app.manifest" "/win32icon:$dest\assets\V2.ico" "/out:$dest\KC Wallpaper Scaler.exe" "$PSScriptRoot\Launcher.cs"
+& "$env:WINDIR/Microsoft.NET/Framework64/v4.0.30319/csc.exe" /nologo /target:winexe /r:System.Windows.Forms.dll /r:System.Drawing.dll /platform:x64 /codepage:65001 "/win32manifest:$PSScriptRoot\app.manifest" "/win32icon:$dest\assets\V2.ico" "/out:$dest\KC Wallpaper Scaler.exe" "$PSScriptRoot\Launcher.cs"
 if($LASTEXITCODE -ne 0){throw 'Erro do compilador'}
 
 

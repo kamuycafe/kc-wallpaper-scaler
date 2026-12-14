@@ -60,7 +60,7 @@ def download(entry, target, *, cancel=None, progress=None):
     checkpoint(cancel)
     deadline = monotonic() + 900
     count = 0
-    with opener.open(entry["url"], timeout=8 if cancel is not None else 45) as response, target.open("xb") as output:
+    with opener.open(entry["url"], timeout=30 if cancel is not None else 45) as response, target.open("xb") as output:
         while block := response.read(256 * 1024):
             checkpoint(cancel)
             count += len(block)
@@ -181,7 +181,7 @@ def main():
     from kc_scale.components import ComponentStore, catalog
 
     if catalog() is None:
-        print("Use Baixar componentes na homologação interna.")
+        print("Catálogo ausente ou inválido. Extraia novamente o ZIP oficial.")
         return 1
     if input("Autorizar download de remoção de fundo? [s/N] ").strip().casefold() != "s":
         return 0

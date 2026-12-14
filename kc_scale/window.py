@@ -1552,7 +1552,7 @@ class Window(QMainWindow):
             mark = QLabel(alignment=Qt.AlignmentFlag.AlignHCenter)
             mark.setPixmap(logo.scaledToHeight(76, Qt.TransformationMode.SmoothTransformation))
             layout.addWidget(mark)
-        lines = ("KC Wallpaper Scaler", "Versão 2.0", "Upscale · Recorte · Identidade visual", "Kamuy Café",
+        lines = ("KC Wallpaper Scaler", "Versão 2.0.1", "Upscale · Recorte · Identidade visual", "Kamuy Café",
                  "Desenvolvido por Urso & Rina", "Com assistência de implementação do Codex",
                  "Gratuito · Código aberto · Processamento local", "© 2026 Kamuy Café")
         for index, line in enumerate(lines):

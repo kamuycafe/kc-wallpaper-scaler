@@ -219,6 +219,10 @@
       <translation>Marca de agua</translation>
     </message>
     <message>
+      <source>Catálogo ausente ou inválido. Extraia novamente o ZIP oficial.</source>
+      <translation>Catálogo ausente o inválido. Vuelve a extraer el ZIP oficial.</translation>
+    </message>
+    <message>
       <source>Centralizar recorte</source>
       <translation>Centrar recorte</translation>
     </message>
@@ -249,6 +253,10 @@
     <message>
       <source>Componentes de IA não instalados</source>
       <translation>Componentes de IA no instalados</translation>
+    </message>
+    <message>
+      <source>Componentes instalados: %1 de %2</source>
+      <translation>Componentes instalados: %1 de %2</translation>
     </message>
     <message>
       <source>Concluído</source>
@@ -361,10 +369,6 @@
     <message>
       <source>Download aproximado de %1 MB do PyPI e GitHub para instalar ONNX Runtime DirectML/CPU e U²-NetP.</source>
       <translation>Descarga unos %1 MB de PyPI y GitHub para instalar ONNX Runtime DirectML/CPU y U²-NetP.</translation>
-    </message>
-    <message>
-      <source>Downloads disponíveis somente na homologação interna.</source>
-      <translation>Descargas disponibles solo para pruebas internas.</translation>
     </message>
     <message>
       <source>Duplicar</source>
@@ -611,6 +615,10 @@
     <message>
       <source>Instalado</source>
       <translation>Instalado</translation>
+    </message>
+    <message>
+      <source>Instalando…</source>
+      <translation>Instalando…</translation>
     </message>
     <message>
       <source>Instalação cancelada.</source>
@@ -1091,8 +1099,8 @@ Urso &amp; Rina</translation>
       <translation>Verificando integridad…</translation>
     </message>
     <message>
-      <source>Versão 2.0</source>
-      <translation>Versión 2.0</translation>
+      <source>Versão 2.0.1</source>
+      <translation>Versión 2.0.1</translation>
     </message>
     <message>
       <source>Voltar</source>

@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/V2.png" width="96" alt="KC Wallpaper Scaler"></p>
 
-# KC Wallpaper Scaler 2.0.0
+# KC Wallpaper Scaler 2.0.1
 
-[Download for Windows x64](https://github.com/kamuycafe/kc-wallpaper-scaler/releases/download/v2.0.0/KC-Wallpaper-Scaler-2.0-win-x64.zip) · [SHA-256](https://github.com/kamuycafe/kc-wallpaper-scaler/releases/download/v2.0.0/SHA256SUMS.txt)
+[Download for Windows x64](https://github.com/kamuycafe/kc-wallpaper-scaler/releases/download/v2.0.1/KC-Wallpaper-Scaler-2.0.1-win-x64.zip) · [SHA-256](https://github.com/kamuycafe/kc-wallpaper-scaler/releases/download/v2.0.1/SHA256SUMS.txt)
 
 [Português](README.md) · [Changes](CHANGELOG.md) · [Notices](THIRD_PARTY_NOTICES.md)
 
@@ -23,12 +23,11 @@ The AI workflows in the manual require separate components that are not included
 
 ## First run on Windows x64
 
-1. Use the latest supported [Microsoft Visual C++ v14 x64 runtime](https://aka.ms/vc14/vc_redist.x64.exe) from Microsoft. Keep any compatible newer installation. The launcher uses .NET Framework 4.x.
-2. Extract the archive to a new writable folder. Back up data before migrating. Never merge old runtime folders.
-3. Run Preparar.cmd once before opening KC Wallpaper Scaler.exe or Iniciar.cmd. Press Y and Enter to fetch Qt for Python 6.12.1 from PyPI (83.2 MB), or Enter to cancel. For offline preparation place both original wheels from [WHEELS-QT.json](docs/WHEELS-QT.json) in a wheels folder next to the EXE. When that folder exists only local files are used. Subsequent launches work offline. Do not redistribute the prepared directory.
-4. The illustrated manual also shows internal AI workflows. These setup instructions apply to this package. AI components and their internal catalog are excluded.
-
-**Setup validation.** Preparar.cmd was tested with both local official wheels and an existing Visual C++ installation. The network response was simulated. A clean Windows installation, live downloads and automatic setup by opening the EXE directly remain unverified. Run Preparar.cmd first.
+1. Check the ZIP SHA-256, back up data and extract to a new writable folder.
+2. Open **KC Wallpaper Scaler.exe**. If prompted, choose **Instalar e abrir** to install or **Agora não** to cancel. Setup uses .NET Framework 4.x. The official Visual C++ x64 installer may request elevation or a restart. Check the Microsoft publisher and follow Windows security prompts.
+3. Wait for Qt for Python 6.12.1 (83.2 MB). For offline setup with compatible Visual C++ already installed, put both original files listed in [WHEELS-QT.json](docs/WHEELS-QT.json) in wheels beside the EXE. If present, this directory is the only source used.
+4. On failure check connectivity, write access and [Visual C++ x64](https://aka.ms/vc14/vc_redist.x64.exe). Use **Preparar.cmd** only for Qt recovery. Discard mismatched downloads and check the official release.
+5. These instructions supersede setup in the 2.0 manual. Do not redistribute the prepared folder. To uninstall, back up your data and delete the portable folder. Keep shared system libraries.
 
 ## Portable use
 
@@ -36,11 +35,11 @@ Extract the entire ZIP to a writable directory. Start KC Wallpaper Scaler.exe or
 
 Open PNG, JPEG or WebP images with Ctrl+O or import a folder with Ctrl+Shift+O. Use Ctrl or Shift to select images. Leave upscaling on Skip to edit without AI. Choose an exact crop for fixed output pixels or a proportional crop for resizing. Use the wheel over the preview to zoom. Drag with the middle or right mouse button to pan. Configure watermark profiles and export to a separate folder. Ctrl+E exports the current image and Ctrl+Shift+E exports the selection. PNG and WebP retain transparency.
 
-AI upscaling uses Real-ESRGAN NCNN Vulkan. Background removal uses U²-NetP with ONNX Runtime and DirectML or CPU. These components are installed separately only in internal testing. Downloads are disabled in the restricted package. Installed components run locally. The PayPal link opens an external website only if clicked.
+AI upscaling uses Real-ESRGAN NCNN Vulkan. Background removal uses U²-NetP with ONNX Runtime and DirectML or CPU. Use Download components to install each option separately with SHA-256 verification. Review provider terms in docs/licencas.md. Once installed, both work offline. Installed components run locally. The PayPal link opens an external website only if clicked.
 
 ## Building
 
-Use Windows PowerShell with the .NET Framework 4.x compiler. Run ./montar.ps1 -Runtime C:\reference\runtime -Destino C:\out\KC-Wallpaper-Scaler-2.0-win-x64 with a clean reference runtime matching runtime.sha256 and a new output folder. This is a packaging recipe, not a source build of every upstream dependency. The application does not enforce runtime hashes at launch. To replace Qt or the Python bindings, close the app and swap a coherent ABI-compatible set in runtime/Lib/site-packages/kc-qt on a working copy. See [source and replacement instructions](docs/FONTES-LGPL.md).
+Use Windows PowerShell with the .NET Framework 4.x compiler. Run ./montar.ps1 -Runtime C:\reference\runtime -Destino C:\out\KC-Wallpaper-Scaler-2.0.1-win-x64 with a clean reference runtime matching runtime.sha256 and a new output folder. This is a packaging recipe, not a source build of every upstream dependency. The application does not enforce runtime hashes at launch. To replace Qt or the Python bindings, close the app and swap a coherent ABI-compatible set in runtime/Lib/site-packages/kc-qt on a working copy. See [source and replacement instructions](docs/FONTES-LGPL.md).
 
 The MIT license covers the original application code. Branding, artwork, external binaries and model rights are separate.
 

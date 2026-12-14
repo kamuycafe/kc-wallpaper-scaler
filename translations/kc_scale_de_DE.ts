@@ -219,6 +219,10 @@
       <translation>Wasserzeichen</translation>
     </message>
     <message>
+      <source>Catálogo ausente ou inválido. Extraia novamente o ZIP oficial.</source>
+      <translation>Katalog fehlt oder ist ungültig. Offizielles ZIP erneut entpacken.</translation>
+    </message>
+    <message>
       <source>Centralizar recorte</source>
       <translation>Zuschnitt zentrieren</translation>
     </message>
@@ -249,6 +253,10 @@
     <message>
       <source>Componentes de IA não instalados</source>
       <translation>KI-Komponenten nicht installiert</translation>
+    </message>
+    <message>
+      <source>Componentes instalados: %1 de %2</source>
+      <translation>Installierte Komponenten: %1 von %2</translation>
     </message>
     <message>
       <source>Concluído</source>
@@ -361,10 +369,6 @@
     <message>
       <source>Download aproximado de %1 MB do PyPI e GitHub para instalar ONNX Runtime DirectML/CPU e U²-NetP.</source>
       <translation>Lädt etwa %1 MB von PyPI und GitHub herunter und installiert ONNX Runtime DirectML/CPU und U²-NetP.</translation>
-    </message>
-    <message>
-      <source>Downloads disponíveis somente na homologação interna.</source>
-      <translation>Downloads sind nur für interne Tests verfügbar.</translation>
     </message>
     <message>
       <source>Duplicar</source>
@@ -611,6 +615,10 @@
     <message>
       <source>Instalado</source>
       <translation>Installiert</translation>
+    </message>
+    <message>
+      <source>Instalando…</source>
+      <translation>Installation läuft…</translation>
     </message>
     <message>
       <source>Instalação cancelada.</source>
@@ -1091,8 +1099,8 @@ Urso &amp; Rina</translation>
       <translation>Integrität wird geprüft…</translation>
     </message>
     <message>
-      <source>Versão 2.0</source>
-      <translation>Version 2.0</translation>
+      <source>Versão 2.0.1</source>
+      <translation>Version 2.0.1</translation>
     </message>
     <message>
       <source>Voltar</source>

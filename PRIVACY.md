@@ -1,4 +1,4 @@
-# Privacidade do KC Wallpaper Scaler v2.0
+# Privacidade do KC Wallpaper Scaler v2.0.1
 
 Desenvolvido por Urso & Rina  
 Com assistência de implementação do Codex  
@@ -16,8 +16,8 @@ O KC Wallpaper Scaler processa as imagens e os carimbos no computador, com bibli
 
 O programa ajusta a orientação pela informação EXIF. A exportação reencoda a imagem e o conjunto de metadados pode variar conforme o formato e as operações. Em um teste com uma imagem sintética, o PNG direto preservou o perfil ICC, enquanto JPEG e WebP descartaram esse perfil. Nenhum dos três preservou autor EXIF nem comentário textual PNG da amostra. A exportação não é um processo de anonimização. O conteúdo visual, o nome e alguns metadados podem identificar a origem.
 
-O gerenciador de componentes acessa GitHub, PyPI e NuGet somente para instalações solicitadas em homologação interna. Os componentes ficam em data/components. O processamento posterior é local.
+O gerenciador de componentes acessa GitHub, PyPI e NuGet somente para instalações solicitadas pelo usuário. Os componentes ficam em data/components. O processamento posterior é local.
 
 O motor externo escolhido pelo usuário opera com as permissões da conta local. A sessão também pode acessar caminhos de rede escolhidos pelo usuário e o seletor do Windows pode exibir locais de rede ou sincronizados. Essas operações pertencem ao motor escolhido, ao sistema ou ao serviço de armazenamento. Revise os arquivos de diagnóstico antes de compartilhá-los.
 
-Na primeira abertura, apenas após confirmação e sem a pasta wheels, preparar_qt.py obtém duas dependências de interface em files.pythonhosted.org. O servidor recebe os dados normais de conexão. O instalador não envia imagens. É possível usar wheels locais. A atualização de Visual C++ é feita separadamente pelo usuário junto à Microsoft.
+Na primeira abertura, apenas após confirmação e sem a pasta wheels, preparar_qt.py obtém duas dependências de interface em files.pythonhosted.org. O servidor recebe os dados normais de conexão. O instalador não envia imagens. É possível usar wheels locais. Após confirmação, o iniciador pode baixar da Microsoft o Visual C++ x64 e executar o instalador oficial após verificar SHA-256 e assinatura.

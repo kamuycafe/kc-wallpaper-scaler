@@ -1,4 +1,4 @@
-# KC Wallpaper Scaler 2.0.0 — Créditos e avisos
+# KC Wallpaper Scaler 2.0.1 — Créditos e avisos
 
 Desenvolvido por Urso & Rina · Kamuy Café · © 2026 Kamuy Café. Assistência de implementação do Codex. O texto MIT em LICENSE cobre o código próprio. Preserve copyright, permissão e isenção de garantia em cópias substanciais. A licença do código não concede direitos sobre a marca, o hexágono V2, as artes do Kamuy Café ou marcas de terceiros. PayPal é marca de seu titular. O QR aponta ao destino de contribuição existente. Não há JPEG oficial do PayPal no pacote.
 
@@ -18,4 +18,4 @@ Desenvolvido por Urso & Rina · Kamuy Café · © 2026 Kamuy Café. Assistência
 
 ## Estado de distribuição
 
-O ZIP contém o editor, sem motores, modelos, catálogo interno, Qt, PySide6, Shiboken6 ou bibliotecas MSVC. Os binários de interface são obtidos separadamente pelo usuário. Não redistribua uma pasta preparada sem reavaliar as condições de todos os componentes. O fluxo de IA permanece restrito.
+O ZIP contém o editor, sem motores, modelos, catálogo interno, Qt, PySide6, Shiboken6 ou bibliotecas MSVC. Os binários de interface são obtidos separadamente pelo usuário. Não redistribua uma pasta preparada sem reavaliar as condições de todos os componentes. O gerenciador baixa os componentes opcionais dos fornecedores mediante solicitação. Aplicam-se os respectivos termos. A licença do código não garante direitos de redistribuição dos pesos.
