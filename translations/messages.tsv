@@ -218,7 +218,7 @@ O recorte exato de %1 × %2 px não cabe na imagem de %3 × %4 px. Amplie a imag
 %1: recorte menor que %2 × %3 px.|%1: crop smaller than %2 × %3 px.|%1: recorte menor que %2 × %3 px.|%1：トリミング範囲が %2 × %3 px 未満です。|%1: область обрезки меньше %2 × %3 px.|%1: ritaglio inferiore a %2 × %3 px.|%1: 자르기 영역이 %2 × %3 px보다 작습니다.|%1：裁剪区域小于 %2 × %3 px。|%1: Zuschnitt kleiner als %2 × %3 px.
 Falha na inicialização.\n%1|Could not start KC Wallpaper Scaler.\n%1|No se pudo iniciar KC Wallpaper Scaler.\n%1|KC Wallpaper Scaler を起動できませんでした。\n%1|Не удалось запустить KC Wallpaper Scaler.\n%1|Impossibile avviare KC Wallpaper Scaler.\n%1|KC Wallpaper Scaler을 시작할 수 없습니다.\n%1|无法启动 KC Wallpaper Scaler。\n%1|KC Wallpaper Scaler konnte nicht gestartet werden.\n%1
 Documento indisponível.|Document unavailable.|Documento no disponible.|ドキュメントがありません。|Документ недоступен.|Documento non disponibile.|문서를 사용할 수 없습니다.|文档不可用。|Dokument nicht verfügbar.
-Versão 2.0.1|Version 2.0.1|Versión 2.0.1|バージョン 2.0.1|Версия 2.0.1|Versione 2.0.1|버전 2.0.1|版本 2.0.1|Version 2.0.1
+Versão 2.0.2|Version 2.0.2|Versión 2.0.2|バージョン 2.0.2|Версия 2.0.2|Versione 2.0.2|버전 2.0.2|版本 2.0.2|Version 2.0.2
 Upscale · Recorte · Identidade visual|Upscale · Crop · Branding|Ampliación · Recorte · Identidad visual|高解像度化 · トリミング · ブランド表示|Увеличение · Обрезка · Водяные знаки|Ingrandimento · Ritaglio · Identità visiva|확대 · 자르기 · 브랜드 표시|超分辨率 · 裁剪 · 品牌标识|Hochskalierung · Zuschnitt · Branding
 Desenvolvido por Urso & Rina|Developed by Urso & Rina|Desarrollado por Urso & Rina|開発：Urso & Rina|Разработчики: Urso & Rina|Sviluppato da Urso & Rina|개발: Urso & Rina|由 Urso & Rina 开发|Entwickelt von Urso & Rina
 Com assistência de implementação do Codex|Implementation assistance by Codex|Con asistencia de Codex en la implementación|実装協力：Codex|Помощь в реализации: Codex|Con il supporto di Codex per l'implementazione|구현 지원: Codex|Codex 协助实现|Unterstützung bei der Implementierung durch Codex
@@ -283,3 +283,5 @@ Agora não|Not now|Ahora no|今はしない|Не сейчас|Non ora|나중에|
 
 Componentes instalados: %1 de %2|Installed components: %1 of %2|Componentes instalados: %1 de %2|インストール済みのコンポーネント：%1 / %2|Установлено компонентов: %1 из %2|Componenti installati: %1 di %2|설치된 구성 요소: %1 / %2|已安装组件：%1 / %2|Installierte Komponenten: %1 von %2
 Instalando…|Installing…|Instalando…|インストール中…|Установка…|Installazione in corso…|설치 중…|正在安装…|Installation läuft…
+
+Criar atalho na Área de Trabalho|Create desktop shortcut|Crear acceso directo en el escritorio|デスクトップにショートカットを作成|Создать ярлык на рабочем столе|Crea collegamento sul desktop|바탕 화면에 바로 가기 만들기|创建桌面快捷方式|Desktopverknüpfung erstellen

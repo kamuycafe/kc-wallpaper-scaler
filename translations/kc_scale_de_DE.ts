@@ -319,6 +319,10 @@
       <translation>Hex-Farbe</translation>
     </message>
     <message>
+      <source>Criar atalho na Área de Trabalho</source>
+      <translation>Desktopverknüpfung erstellen</translation>
+    </message>
+    <message>
       <source>Criar perfil…</source>
       <translation>Profil erstellen…</translation>
     </message>
@@ -1099,8 +1103,8 @@ Urso &amp; Rina</translation>
       <translation>Integrität wird geprüft…</translation>
     </message>
     <message>
-      <source>Versão 2.0.1</source>
-      <translation>Version 2.0.1</translation>
+      <source>Versão 2.0.2</source>
+      <translation>Version 2.0.2</translation>
     </message>
     <message>
       <source>Voltar</source>

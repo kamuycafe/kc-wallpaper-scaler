@@ -320,6 +320,10 @@
       <translation>Цвет HEX</translation>
     </message>
     <message>
+      <source>Criar atalho na Área de Trabalho</source>
+      <translation>Создать ярлык на рабочем столе</translation>
+    </message>
+    <message>
       <source>Criar perfil…</source>
       <translation>Создать профиль…</translation>
     </message>
@@ -1100,8 +1104,8 @@ Urso &amp; Rina</translation>
       <translation>Проверка целостности…</translation>
     </message>
     <message>
-      <source>Versão 2.0.1</source>
-      <translation>Версия 2.0.1</translation>
+      <source>Versão 2.0.2</source>
+      <translation>Версия 2.0.2</translation>
     </message>
     <message>
       <source>Voltar</source>

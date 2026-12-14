@@ -1,4 +1,4 @@
-# KC Wallpaper Scaler 2.0.1
+# KC Wallpaper Scaler 2.0.2
 
 [Manual ilustrado em PDF](docs/KC-Wallpaper-Scaler-2.0-Manual.pdf)
 
@@ -7,10 +7,12 @@ Aplicativo desktop do Kamuy Café para ampliar, recortar, redimensionar, editar 
 ## Preparação inicial no Windows x64
 
 1. Confira o SHA-256 do ZIP. Faça backup de data e extraia tudo em uma pasta nova e gravável. Não misture versões.
-2. Abra **KC Wallpaper Scaler.exe**. Se faltarem dependências, escolha **Instalar e abrir** ou **Agora não**. A preparação gráfica usa .NET Framework 4.x. O instalador oficial do Visual C++ x64 pode pedir elevação ou reinicialização. Confira o fornecedor Microsoft e respeite os avisos do Windows.
-3. Aguarde a instalação do Qt para Python 6.12.1 (83,2 MB). Sem internet, com Visual C++ compatível já instalado, coloque os dois arquivos originais de [WHEELS-QT.json](docs/WHEELS-QT.json) na pasta wheels junto ao EXE. Se essa pasta existir, somente ela será usada.
+2. Na pasta extraída, dê dois cliques em **Iniciar.cmd** a cada abertura. Mantenha todos os arquivos juntos. O script abre o editor diretamente pelo Python portátil. Se necessário, Preparar dependencias.exe instala apenas os pré-requisitos. Se faltarem dependências, escolha **Instalar e abrir** ou **Agora não**. Para criar o atalho **KC Wallpaper Scaler**, marque **Criar atalho na Área de Trabalho** antes de instalar. Mantenha a pasta no mesmo local para que o atalho continue funcionando. A preparação gráfica usa .NET Framework 4.x. O instalador oficial do Visual C++ x64 pode pedir elevação ou reinicialização. Confira o fornecedor Microsoft e respeite os avisos do Windows.
+3. Aguarde a instalação do Qt para Python 6.12.1 (83,2 MB). Sem internet, com Visual C++ compatível já instalado, coloque os dois arquivos originais de [WHEELS-QT.json](docs/WHEELS-QT.json) na pasta wheels junto ao Iniciar.cmd. Se essa pasta existir, somente ela será usada.
 4. Em caso de falha, verifique a conexão, as permissões e o [Visual C++ x64](https://aka.ms/vc14/vc_redist.x64.exe). Use **Preparar.cmd** somente para recuperar o Qt. Se o hash divergir, descarte o arquivo e confira a versão oficial.
 5. Estas instruções atualizam o primeiro uso do manual 2.0. Não redistribua a pasta preparada. Para desinstalar, salve seus dados e remova a pasta portátil. Preserve o runtime compartilhado do Windows.
+
+Para criar ou recriar o atalho depois da instalação, use **Ajuda → Criar atalho na Área de Trabalho**. O atalho **KC Wallpaper Scaler** abre **Iniciar.cmd** e usa o ícone oficial. Se já existir um atalho com esse nome, ele será preservado. Se você moveu a pasta, renomeie o atalho antigo antes de criar o novo.
 
 ## Usar
 

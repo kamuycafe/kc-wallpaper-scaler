@@ -1,4 +1,4 @@
-# Segurança do KC Wallpaper Scaler v2.0.1
+# Segurança do KC Wallpaper Scaler v2.0.2
 
 ## Relato reservado
 

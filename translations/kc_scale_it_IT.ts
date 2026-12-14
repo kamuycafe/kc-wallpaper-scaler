@@ -319,6 +319,10 @@
       <translation>Colore esadecimale</translation>
     </message>
     <message>
+      <source>Criar atalho na Área de Trabalho</source>
+      <translation>Crea collegamento sul desktop</translation>
+    </message>
+    <message>
       <source>Criar perfil…</source>
       <translation>Crea profilo…</translation>
     </message>
@@ -1099,8 +1103,8 @@ Urso &amp; Rina</translation>
       <translation>Verifica integrità…</translation>
     </message>
     <message>
-      <source>Versão 2.0.1</source>
-      <translation>Versione 2.0.1</translation>
+      <source>Versão 2.0.2</source>
+      <translation>Versione 2.0.2</translation>
     </message>
     <message>
       <source>Voltar</source>

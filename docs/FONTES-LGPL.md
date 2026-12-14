@@ -13,7 +13,7 @@ Esta edição não transporta binários Qt, PySide6 nem Shiboken6. O usuário po
 1. Feche o aplicativo. Duplique a pasta portátil em local gravável. Preserve data em backup e trabalhe na cópia.
 2. Em runtime/Lib/site-packages/kc-qt substitua PySide6 e shiboken6 por um conjunto compatível com Windows x64 e Python 3.14. Mantenha Qt6Core, Qt6Gui, Qt6Widgets, Qt6Svg, pyside6.abi3 e shiboken6.abi3 coerentes com os módulos .pyd. Use plugins/platforms, plugins/imageformats e plugins/iconengines sob PySide6. Mantenha translations. Não misture plugins de versões incompatíveis.
 3. Confira na raiz com runtime\python.exe -B -c "import PySide6,shiboken6;from PySide6.QtCore import qVersion;print(PySide6.__file__,shiboken6.__file__,qVersion())". Inicie por Iniciar.cmd. Verifique SVG, importação, recorte, idioma e exportação. Para desfazer, feche o programa e restaure o conjunto original inteiro.
-4. Para restaurar, mova a pasta kc-qt para backup fora de site-packages e reabra o EXE. É possível manter uma biblioteca modificada compatível sem reinstalar. Não apague data. O programa não confere assinaturas nem hashes próprios de Qt ao iniciar.
+4. Para restaurar, mova a pasta kc-qt para backup fora de site-packages e abra novamente pelo Iniciar.cmd. É possível manter uma biblioteca modificada compatível sem reinstalar. Não apague data. O programa não confere assinaturas nem hashes próprios de Qt ao iniciar.
 
 ## Reconstrução de referência
 

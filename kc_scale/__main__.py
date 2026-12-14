@@ -4,6 +4,18 @@ import os
 from pathlib import Path
 import sys
 
+def startup_error(exc_type, error, tb):
+    import ctypes
+    import traceback
+    detail = "".join(traceback.format_exception(exc_type, error, tb))
+    logging.error(detail)
+    ctypes.windll.user32.MessageBoxW(None, detail, "KC Wallpaper Scaler", 0x10)
+
+
+if sys.platform == "win32" and sys.stderr is None:
+    sys.excepthook = startup_error
+
+
 import PySide6
 from PySide6.QtCore import QCoreApplication
 from PySide6.QtWidgets import QApplication, QMessageBox
@@ -21,7 +33,7 @@ def main():
         QCoreApplication.setLibraryPaths([plugin_path])
     app = QApplication(sys.argv)
     app.setApplicationName("KC Wallpaper Scaler")
-    app.setApplicationVersion("2.0.1")
+    app.setApplicationVersion("2.0.2")
     app.setStyle("Fusion")
     app.setStyleSheet(STYLE)
     install_translations(app, root)

@@ -1,5 +1,10 @@
 # Histórico de alterações
 
+## 2.0.2 — 14/12/2026
+
+- Abra o programa pelo Iniciar.cmd. O script inicia o editor diretamente pelo Python portátil e chama a preparação gráfica somente quando necessário.
+- Criação opcional do atalho na preparação inicial e pelo menu Ajuda, inclusive para restaurar um atalho removido. Atalhos existentes são preservados.
+
 ## 2.0.1 — 14/12/2026
 
 - Preparação gráfica pelo EXE com confirmação e verificação de integridade. Preparar.cmd permanece para recuperação.

@@ -1,5 +1,6 @@
 from dataclasses import dataclass, replace
 import logging
+import subprocess
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from threading import Thread
@@ -1310,8 +1311,15 @@ class Window(QMainWindow):
         self.language_actions.triggered.connect(lambda action: self.change_language(action.data()))
         add(help_menu, "Manual de utilização", lambda: self.document("README.md", "Manual de utilização"), "F1")
         add(help_menu, "Licenças e créditos", lambda: self.document("docs/licencas.md", "Licenças e créditos"))
+        add(help_menu, "Criar atalho na Área de Trabalho", self.create_desktop_shortcut)
         add(help_menu, "Sobre o KC Wallpaper Scaler", self.about)
         self.contribution_action = add(help_menu, "Contribuir", self.show_contribution)
+
+    def create_desktop_shortcut(self):
+        try:
+            subprocess.Popen([str(self.root / "Preparar dependencias.exe"), "--desktop-shortcut"], cwd=self.root)
+        except OSError as error:
+            QMessageBox.warning(self, tr("Criar atalho na Área de Trabalho"), str(error))
 
     def retranslate_static(self):
         contribution_label = tr("Contribuir")
@@ -1552,7 +1560,7 @@ class Window(QMainWindow):
             mark = QLabel(alignment=Qt.AlignmentFlag.AlignHCenter)
             mark.setPixmap(logo.scaledToHeight(76, Qt.TransformationMode.SmoothTransformation))
             layout.addWidget(mark)
-        lines = ("KC Wallpaper Scaler", "Versão 2.0.1", "Upscale · Recorte · Identidade visual", "Kamuy Café",
+        lines = ("KC Wallpaper Scaler", "Versão 2.0.2", "Upscale · Recorte · Identidade visual", "Kamuy Café",
                  "Desenvolvido por Urso & Rina", "Com assistência de implementação do Codex",
                  "Gratuito · Código aberto · Processamento local", "© 2026 Kamuy Café")
         for index, line in enumerate(lines):

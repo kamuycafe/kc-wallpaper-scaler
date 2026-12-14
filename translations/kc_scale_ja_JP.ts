@@ -318,6 +318,10 @@
       <translation>16 進カラーコード</translation>
     </message>
     <message>
+      <source>Criar atalho na Área de Trabalho</source>
+      <translation>デスクトップにショートカットを作成</translation>
+    </message>
+    <message>
       <source>Criar perfil…</source>
       <translation>プロファイルを作成…</translation>
     </message>
@@ -1098,8 +1102,8 @@ Urso &amp; Rina</translation>
       <translation>整合性を確認中…</translation>
     </message>
     <message>
-      <source>Versão 2.0.1</source>
-      <translation>バージョン 2.0.1</translation>
+      <source>Versão 2.0.2</source>
+      <translation>バージョン 2.0.2</translation>
     </message>
     <message>
       <source>Voltar</source>

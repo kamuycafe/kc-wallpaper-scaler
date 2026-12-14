@@ -93,7 +93,7 @@ def main():
     if local.is_dir():
         print('Instalar Qt de wheels locais? / Install Qt from local wheels?')
     else:
-        print('KC Wallpaper Scaler 2.0.1 | Qt, PySide6 Essentials + Shiboken6 6.12.1')
+        print('KC Wallpaper Scaler 2.0.2 | Qt, PySide6 Essentials + Shiboken6 6.12.1')
         print('Baixar do PyPI? / Download from PyPI? 83.2 MB (files.pythonhosted.org)')
     print('LGPLv3 | docs/FONTES-LGPL.md | S/Y = Sim/Yes, Enter = Cancelar/Cancel')
     if input('> ').strip().lower() not in ('s', 'y', 'sim', 'yes'):

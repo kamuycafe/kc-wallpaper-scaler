@@ -1,4 +1,4 @@
-# Privacidade do KC Wallpaper Scaler v2.0.1
+# Privacidade do KC Wallpaper Scaler v2.0.2
 
 Desenvolvido por Urso & Rina  
 Com assistência de implementação do Codex  

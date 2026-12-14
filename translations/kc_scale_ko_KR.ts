@@ -318,6 +318,10 @@
       <translation>16진수 색상</translation>
     </message>
     <message>
+      <source>Criar atalho na Área de Trabalho</source>
+      <translation>바탕 화면에 바로 가기 만들기</translation>
+    </message>
+    <message>
       <source>Criar perfil…</source>
       <translation>프로필 만들기…</translation>
     </message>
@@ -1098,8 +1102,8 @@ Urso &amp; Rina</translation>
       <translation>무결성 확인 중…</translation>
     </message>
     <message>
-      <source>Versão 2.0.1</source>
-      <translation>버전 2.0.1</translation>
+      <source>Versão 2.0.2</source>
+      <translation>버전 2.0.2</translation>
     </message>
     <message>
       <source>Voltar</source>

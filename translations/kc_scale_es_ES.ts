@@ -319,6 +319,10 @@
       <translation>Color hexadecimal</translation>
     </message>
     <message>
+      <source>Criar atalho na Área de Trabalho</source>
+      <translation>Crear acceso directo en el escritorio</translation>
+    </message>
+    <message>
       <source>Criar perfil…</source>
       <translation>Crear perfil…</translation>
     </message>
@@ -1099,8 +1103,8 @@ Urso &amp; Rina</translation>
       <translation>Verificando integridad…</translation>
     </message>
     <message>
-      <source>Versão 2.0.1</source>
-      <translation>Versión 2.0.1</translation>
+      <source>Versão 2.0.2</source>
+      <translation>Versión 2.0.2</translation>
     </message>
     <message>
       <source>Voltar</source>
